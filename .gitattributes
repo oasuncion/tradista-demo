@@ -1,0 +1,12 @@
+*.sh text eol=lf
+*.conf text eol=lf
+*.bat text eol=crlf
+deployed-app/*/db-derby-*/bin/NetworkServerControl text eol=lf
+deployed-app/*/db-derby-*/bin/dblook text eol=lf
+deployed-app/*/db-derby-*/bin/ij text eol=lf
+deployed-app/*/db-derby-*/bin/setEmbeddedCP text eol=lf
+deployed-app/*/db-derby-*/bin/setNetworkClientCP text eol=lf
+deployed-app/*/db-derby-*/bin/setNetworkServerCP text eol=lf
+deployed-app/*/db-derby-*/bin/startNetworkServer text eol=lf
+deployed-app/*/db-derby-*/bin/stopNetworkServer text eol=lf
+deployed-app/*/db-derby-*/bin/sysinfo text eol=lf
