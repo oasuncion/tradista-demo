@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <install4j version="13.2" transformSequenceNumber="13">
-  <directoryPresets config="./dist" />
-  <application name="Eclipse Tradista - Demo package" applicationId="5837-6009-0667-1908" mediaDir="./dist" mediaFilePattern="${compiler:sys.shortName}-${compiler:sys.platform}-${compiler:sys.version}" shortName="tradistademo" publisher="Olivier Asuncion" publisherWeb="https://www.tradista.finance" version="3.3.0-RC1" convertDotsToUnderscores="false" macVolumeId="92ce865bfad9700d">
+  <directoryPresets config="C:/Pro/TradistaDemo/Workspace/tradista-demo/deployed-app" />
+  <application name="Eclipse Tradista - Demo package" applicationId="5837-6009-0667-1908" mediaDir="./dist" mediaFilePattern="${compiler:sys.shortName}-${compiler:sys.platform}-${compiler:sys.version}" shortName="tradistademo" publisher="Olivier Asuncion" publisherWeb="https://www.tradista.finance" version="3.3.0" convertDotsToUnderscores="false" macVolumeId="92ce865bfad9700d">
     <jreBundles jdkProviderId="Adoptium" release="24/jdk-24.0.2+12">
       <modules>
         <defaultModules set="all" />
@@ -14,6 +14,7 @@
     </mountPoints>
     <entries>
       <dirEntry mountPoint="24" file="./deployed-app/mac-aarch64" subDirectory="TradistaDemoLinux" />
+      <dirEntry mountPoint="24" file="./deployed-app/common" subDirectory="common" />
     </entries>
   </files>
   <installerGui>
