@@ -2,7 +2,7 @@
 
 ![License](https://img.shields.io/badge/License-Apache_2.0-33ff99.svg?link=https://www.apache.org/licenses/LICENSE-2.0)&emsp;![Version](https://img.shields.io/badge/Version%20-%203.3.0--RC1%20-%2033ff99?color=33ff99)&emsp;![Downloads](https://img.shields.io/github/downloads/oasuncion/tradista-demo/total?color=33ff99)
 
-Welcome to the official Eclipse Tradista demo package. This self-contained environment allows you to deploy and explore Eclipse Tradista locally on **Windows** and **Linux/Unix** in just a few clicks.
+Welcome to the official Eclipse Tradista demo package. This self-contained environment allows you to deploy and explore Eclipse Tradista locally on **Windows**, **Linux/Unix**, and **macOS** in just a few clicks.
 
 This pre-configured package includes:
 * **Eclipse Tradista Database** (Pre-loaded with sample data)
@@ -18,11 +18,11 @@ Follow these steps in order to spin up your local environment:
 ### 1. Launch the Stack
 Execute the following scripts from your installation directory depending on your OS:
 
-| Step | Component | Windows Script | Linux/Unix Script |
-| :--- | :--- | :--- | :--- |
-| **1** | 🗄️ **Database** | `startTradistaDB.bat` | `./startTradistaDB.sh` |
-| **2** | ⚙️ **Server** | `startTradistaServer.bat` | `./startTradistaServer.sh` |
-| **3** | 💻 **Desktop Client** | `startTradistaClient.bat` | `./startTradistaClient.sh` |
+| Step | Component | Windows Script | Linux Script | macOS Script |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | 🗄️ **Database** | `startTradistaDB.bat` | `./startTradistaDB.sh` | `startTradistaDB.command` |
+| **2** | ⚙️ **Server** | `startTradistaServer.bat` | `./startTradistaServer.sh` | `startTradistaServer.command` |
+| **3** | 💻 **Desktop Client** | `startTradistaClient.bat` | `./startTradistaClient.sh` | `startTradistaClient.command` |
 
 ### 2. Access the Web Dashboards
 Open your browser and navigate to the specialized modules:
