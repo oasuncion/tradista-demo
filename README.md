@@ -18,7 +18,7 @@ Follow these steps in order to spin up your local environment:
 ### 1. Launch the Stack
 Execute the following scripts from your installation directory depending on your OS:
 
-| Step | Component | Windows Script | Linux/Unix Script |
+| Step | Component | Windows Script | Linux Script |
 | :--- | :--- | :--- | :--- |
 | **1** | 🗄️ **Database** | `startTradistaDB.bat` | `./startTradistaDB.sh` |
 | **2** | ⚙️ **Server** | `startTradistaServer.bat` | `./startTradistaServer.sh` |
